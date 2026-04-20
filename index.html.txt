@@ -1,0 +1,78 @@
+<div class="main-container">
+    <div class="play-market-btn purple-style" onclick="openModal('apkModal')">
+        <div class="icon">
+            <svg viewBox="0 0 512 512" width="32" height="32">
+                <path fill="#4285F4" d="M12 51l0 410 327-205z"/><path fill="#34A853" d="M339 256l107 67 54-85-54-87z"/><path fill="#FBBC04" d="M12 51l327 205 107-122z"/><path fill="#EA4335" d="M12 461l327-205 107 122z"/>
+            </svg>
+        </div>
+        <div class="text">
+            <span class="top-text">GET IT ON</span>
+            <span class="main-text">Завантажити APK</span>
+        </div>
+    </div>
+
+    <div class="play-market-btn gold-style" onclick="openModal('originalModal')">
+        <div class="icon">
+            <img src="https://img.icons8.com/color/48/verified-badge.png" width="32">
+        </div>
+        <div class="text">
+            <span class="top-text">SECURE DOWNLOAD</span>
+            <span class="main-text">Оригінальні сайти</span>
+        </div>
+    </div>
+
+    <div class="play-market-btn ai-style" onclick="openModal('aiModal')">
+        <div class="icon">
+            <img src="https://img.icons8.com/fluency/48/artificial-intelligence.png" width="32">
+        </div>
+        <div class="text">
+            <span class="top-text">POPULAR TOOLS</span>
+            <span class="main-text">Найпопулярніші ШІ</span>
+        </div>
+    </div>
+</div>
+
+<div id="apkModal" class="modal-overlay">
+    <div class="modal-box">
+        <h3>Оберіть сервіс:</h3>
+        <button class="menu-btn apkpure" onclick="navTo('https://apkpure.com')">🚀 APKPure</button>
+        <button class="menu-btn uptodown" onclick="openDeviceMenu()">📂 Uptodown (Пристрій)</button>
+        <button class="cancel-link" onclick="closeAll()">Скасувати</button>
+    </div>
+</div>
+
+<div id="deviceModal" class="modal-overlay">
+    <div class="modal-box">
+        <h3>Пристрій для Uptodown:</h3>
+        <button class="device-opt" onclick="navTo('https://en.uptodown.com/windows')">💻 Windows</button>
+        <button class="device-opt" onclick="navTo('https://en.uptodown.com/mac')">🖥️ Mac</button>
+        <button class="device-opt" onclick="navTo('https://en.uptodown.com/android')">📱 Android</button>
+        <button class="cancel-link" onclick="backToApk()">Назад</button>
+    </div>
+</div>
+
+<div id="originalModal" class="modal-overlay">
+    <div class="modal-box">
+        <h3>Офіційні магазини:</h3>
+        <button class="store-opt google" onclick="navTo('https://google.com')">🌐 Google</button>
+        <button class="store-opt play" onclick="navTo('https://play.google.com/store')">🤖 Play Market</button>
+        <button class="store-opt galaxy" onclick="navTo('https://galaxy.store')">🌌 Galaxy Store</button>
+        <button class="store-opt apple" onclick="navTo('https://www.apple.com/app-store/')">🍎 App Store</button>
+        <button class="store-opt microsoft" onclick="navTo('https://apps.microsoft.com')">🪟 Microsoft Store</button>
+        <button class="cancel-link" onclick="closeAll()">Закрити</button>
+    </div>
+</div>
+
+<div id="aiModal" class="modal-overlay">
+    <div class="modal-box">
+        <h3>Популярний інтелект:</h3>
+        <button class="ai-opt gemini" onclick="navTo('https://gemini.google.com')">✨ Google Gemini</button>
+        <button class="ai-opt vids" onclick="navTo('https://vids.google.com')">🎬 Google Vids (Відео)</button>
+        <button class="ai-opt gflow" onclick="navTo('https://labs.google/fx/tools/flow')">🌊 Google Flow</button>
+        <button class="ai-opt chatgpt" onclick="navTo('https://chatgpt.com')">💬 ChatGPT</button>
+        <button class="ai-opt claude" onclick="navTo('https://claude.ai')">🧠 Claude AI</button>
+        <button class="ai-opt flow-ai" onclick="navTo('https://flow.ai')">⚡ Flow AI</button>
+        <button class="ai-opt grok" onclick="navTo('https://grok.com')">🚀 Grok (xAI)</button>
+        <button class="cancel-link" onclick="closeAll()">Закрити</button>
+    </div>
+</div>

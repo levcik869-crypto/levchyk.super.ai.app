@@ -1,0 +1,23 @@
+function openModal(id) {
+    document.getElementById(id).style.display = "flex";
+}
+
+function closeModals() {
+    document.querySelectorAll('.modal').forEach(m => m.style.display = "none");
+}
+
+function navTo(url) {
+    window.open(url, "_blank");
+    closeModals();
+}
+
+function goToAPKPure() {
+    window.open("https://apkpure.com", "_blank");
+}
+
+// Закриття при натисканні на темний фон
+window.onclick = function(event) {
+    if (event.target.className === 'modal') {
+        closeModals();
+    }
+}

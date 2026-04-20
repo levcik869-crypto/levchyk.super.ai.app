@@ -1,0 +1,75 @@
+.main-container {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.play-market-btn {
+    display: flex;
+    align-items: center;
+    background: #000;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.3s;
+    min-width: 220px;
+}
+
+.purple-style { border-color: #7b2cbf; }
+.gold-style { border-color: #ff9f1c; }
+.ai-style { border-color: #00f5d4; }
+
+.play-market-btn:hover { transform: scale(1.05); }
+
+.text { display: flex; flex-direction: column; margin-left: 10px; text-align: left; }
+.top-text { font-size: 10px; opacity: 0.8; text-transform: uppercase; }
+.main-text { font-size: 16px; font-weight: bold; }
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-box {
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    width: 300px;
+    max-height: 85vh;
+    overflow-y: auto;
+    text-align: center;
+}
+
+.menu-btn, .device-opt, .store-opt, .ai-opt {
+    display: block; width: 100%; padding: 12px; margin: 10px 0;
+    border: none; border-radius: 10px; font-weight: bold; cursor: pointer; color: white;
+}
+
+.gemini { background: linear-gradient(45deg, #4285F4, #9b51e0); }
+.vids { background: #ea4335; }
+.gflow { background: #4285F4; }
+.chatgpt { background: #10a37f; }
+.claude { background: #d97757; }
+.flow-ai { background: #3a0ca3; }
+.grok { background: #000; }
+
+.apkpure { background: #7b2cbf; }
+.uptodown { background: #2d6a4f; }
+.device-opt { background: #1a73e8; }
+.google { background: #4285F4; }
+.play { background: #34A853; }
+.galaxy { background: #03045e; }
+.apple { background: #555; }
+.microsoft { background: #00a4ef; }
+
+.cancel-link { margin-top: 10px; color: red; cursor: pointer; background: none; border: none; text-decoration: underline; }
